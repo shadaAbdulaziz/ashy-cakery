@@ -1,0 +1,109 @@
+.about-page {
+  min-height: 100vh;
+  background-image: url("/public/bg-y.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.about-container {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 25px;
+
+  color: var(--primary);
+  background: rgba(255, 255, 255, 0.85); 
+  border-radius: 12px;
+}
+
+/* العنوان */
+.about-title {
+  font-size: 34px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* العناوين الفرعية */
+.about-subtitle {
+  font-size: 28px;
+  margin-top: 25px;
+  text-align: center;
+  color: rgb(183, 36, 65);
+}
+
+/* النص */
+.about-text {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* القائمة */
+.about-list {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+  font-size: 18px;
+}
+
+.about-list li {
+  margin-bottom: 8px;
+}
+
+.about-list li::before {
+  content: "💖 ";
+}
+
+/* الصور */
+.about-images {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin: 20px 0;
+  flex-wrap: wrap; /* 👈 مهم للموبايل */
+}
+
+.about-images img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 5px 11px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.about-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px var(--primary);
+}
+
+/* 📱 الموبايل */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 24px;
+  }
+
+  .about-subtitle {
+    font-size: 20px;
+  }
+
+  .about-text {
+    font-size: 16px;
+  }
+
+  .about-images img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .about-container {
+    margin: 20px;
+    padding: 15px;
+  }
+}

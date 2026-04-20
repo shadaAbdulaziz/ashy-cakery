@@ -1,0 +1,19 @@
+.App {
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 768px) {
+  .cart-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  h1 {
+    font-size: 18px;
+  }
+
+  .product-card {
+    max-width: 100%;
+  }
+}

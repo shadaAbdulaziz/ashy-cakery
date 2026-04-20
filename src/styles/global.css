@@ -1,0 +1,17 @@
+:root {
+  --primary: #68587f;
+  --secondary: #F29B97;
+  --bg: #F5F3FF;
+  --text-dark: #1F1F1F;
+  --text-light: #f4eebb;
+  --white: #FFFFFF;
+  --hover:var(--text-light)
+}
+body {
+  color: var(--primary);
+  font-family: "Alkatra", serif;
+  background-image: url("/public/bg-y.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
